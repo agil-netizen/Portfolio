@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agil Ulwan Hamawi · Portofolio</title>
+    <meta name="description" content="Portofolio Agil Ulwan Hamawi — Prodi Sistem Informasi. Proyek, keahlian, dan kontak." />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Lewati ke konten</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a class="brand" href="#">Agil.</a>
+
+        <nav class="nav" aria-label="Navigasi utama">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Buka menu">
+            <span class="nav-toggle-line"></span>
+            <span class="nav-toggle-line"></span>
+            <span class="nav-toggle-line"></span>
+          </button>
+          <ul id="nav-menu" class="nav-menu">
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#keahlian">Keahlian</a></li>
+            <li><a href="#proyek">Proyek</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+          </ul>
+        </nav>
+
+        <button id="theme-toggle" class="theme-toggle" aria-label="Ganti tema" title="Ganti tema">
+          <span class="theme-icon">🌙</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="section hero" aria-label="Perkenalan">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <h1>Halo, saya <span class="accent">Agil Ulwan Hamawi</span></h1>
+            <p class="subtitle">Mahasiswa <strong>Program Studi Sistem Informasi</strong> dengan ketertarikan dengan web developing dan projek IT lainnya.</p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#proyek">Lihat Proyek</a>
+              <a class="btn" href="#kontak">Hubungi Saya</a>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <img src="WhatsApp Image 2025-09-30 at 20.30.10_0d06318a.jpg" alt="" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Profile Section -->
+      <section class="profile-section section">
+        <div class="profile-container">
+          <div class="profile-photo">
+            <img src="assets/images/foto_Agil.jpg" alt="Foto Profil Agil" style="width:180px;height:180px;object-fit:cover;border-radius:50%;box-shadow:0 4px 24px #0002;" />
+          </div>
+          <div class="profile-bio">
+            <h2>Agil Hamawi</h2>
+            <p>Mahasiswa, pengembang, dan pembelajar teknologi. Selalu bersemangat untuk berinovasi dan berkolaborasi.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tentang -->
+      <section id="tentang" class="section about" aria-label="Tentang Saya">
+        <div class="container">
+          <div class="section-head">
+            <h2>Tentang Saya</h2>
+
+          </div>
+          <div class="about-grid">
+            <div class="about-card">
+              <h3>Fokus</h3>
+              <ul>
+                <li>Pengembangan Web Frontend dasarr</li>
+                <li>Perancangan Basis Data & ERD</li>
+                <li>Analisis Kebutuhan & Dokumentasi</li>
+              </ul>
+            </div>
+            <div class="about-card">
+              <h3>Pendidikan</h3>
+              <ul>
+                <li>SD N 1 Karangasem</li>
+                <li>SMP N 1 Karangasem</li>
+                <li>MAN Karangasem</li>
+                <li>Universitas Pendidikan Ganesha</li>
+                <li></li>
+              </ul>
+            </div>
+            <div class="about-card">
+              <h3>Skill</h3>
+              <ul>
+                <li>Komunikasi</li>
+                <li>Kolaboratif</li>
+                <li>Improvisasi Diri</li>
+                
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Keahlian -->
+      <section id="keahlian" class="section skills" aria-label="Keahlian">
+        <div class="container">
+          <div class="section-head">
+            <h2>Keahlian</h2>
+            <p>Teknologi dan alat yang sering saya gunakan.</p>
+          </div>
+          <ul class="skills-list">
+            <li>HTML</li>
+            <li>CSS Dasar</li>
+            <li>JavaScript</li>
+            <li>Git & GitHub</li>
+            <li>SQL Dasar</li>
+            <li>Figma</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Proyek -->
+      <section id="proyek" class="section projects" aria-label="Proyek">
+        <div class="container">
+          <div class="section-head">
+            <h2>Proyek <span class="badge-new">NEW</span></h2>
+            <p>Beberapa karya yang pernah saya kerjakan atau pelajari.</p>
+          </div>
+
+          <div id="project-grid" class="project-grid" aria-live="polite">
+            <article class="project-card">
+              <div class="project-thumb">
+                <img src="./nextcloud.jpg" alt="Nextcloud Server" style="width:100%;height:100%;object-fit:cover;display:block;" />
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Nextcloud Server</h3>
+                <p>Membangun server Nextcloud untuk sinkronisasi file, kalender, dan kolaborasi.</p>
+                <a href="#" class="btn btn-primary" target="_blank" rel="noopener">Demo</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="achievement" class="section" aria-label="Pencapaian">
+        <div class="container">
+          <div class="section-head">
+            <h2>Achievements</h2>
+            <p>Tiga piagam/sertifikat yang pernah saya raih.</p>
+          </div>
+          <div class="project-grid">
+            <article class="project-card">
+              <div class="project-thumb">
+                <img src="manajemen.png" alt="Sertifikat Manajemen Dasar" style="width:100%;height:100%;object-fit:cover;" />
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Manajemen Dasar</h3>
+                <p>Sertifikat dari Dicoding.</p>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-thumb">
+                <img src="java.png" alt="Sertifikat Java" style="width:100%;height:100%;object-fit:cover;" />
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Java</h3>
+                <p>Penghargaan Dasar Java</p>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-thumb">
+                <img src="c.png" alt="Sertifikat Pelatihan Dasar C" style="width:100%;height:100%;object-fit:cover;" />
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Pelatihan Dasar C</h3>
+                <p>Piagam Pelatihan Dasar C.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CV Section -->
+      <section class="cv-section section">
+        <div class="cv-container">
+          <h2>Curriculum Vitae</h2>
+          <p>Unduh CV saya untuk mengetahui pengalaman, pendidikan, dan keahlian lebih lengkap.</p>
+          <a href="assets/images/Biru%20dan%20Putih%20Modern%20Profesional%20Cv%20Resume%20Riwayat%20Hidup.pdf" class="btn btn-primary" target="_blank" rel="noopener">Download CV (PDF)</a>
+        </div>
+      </section>
+
+      <!-- Kontak -->
+      <section id="kontak" class="section contact" aria-label="Kontak">
+        <div class="container contact-inner">
+          <div class="contact-text">
+            <h2>Ingin berkolaborasi?</h2>
+            <p>Silakan hubungi saya melalui email atau media sosial berikut.</p>
+            <ul class="contact-list">
+              <li><a href="mailto:agil@student.undiksha.ac.id">agil@student.undiksha.ac.id</a></li>
+              <li><a href="https://www.instagram.com/agilhamawi22/?igsh=M2dvOWgwczRxZ2Ri&utm_source=qr#" target="_blank" rel="noreferrer noopener">instagram</a></li>
+              <li><a href="https://www.linkedin.com/in/agil-ulwan-hamawi-0aba99387/" target="_blank" rel="noreferrer noopener">LinkedIn</a></li>
+            </ul>
+          </div>
+          <form class="contact-form" action="#" method="post" onsubmit="return false">
+            <div class="form-field">
+              <label for="name">Nama</label>
+              <input id="name" name="name" type="text" placeholder="Nama Anda" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="email@contoh.com" required />
+            </div>
+            <div class="form-field">
+              <label for="message">Pesan</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tulis pesan Anda..." required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit" id="send-msg">Kirim Pesan</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+   
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Agil Ulwan Hamawi · Sistem Informasi</p>
+        <a href="#" class="back-to-top" aria-label="Kembali ke atas">↑</a>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+    <script>
+      // Interaksi: blob utama mengikuti mouse
+      window.addEventListener('mousemove', function(e) {
+        const x = (e.clientX / window.innerWidth) * 100;
+        const y = (e.clientY / window.innerHeight) * 100;
+        document.body.style.setProperty('--x', x + '%');
+        document.body.style.setProperty('--y', y + '%');
+      });
+    </script>
+  </body>
+  </html>
+
+
